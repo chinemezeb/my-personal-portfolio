@@ -1,0 +1,11 @@
+#print('The answer is:',42)
+#ans=42
+#print('The answer:',ans)
+#username=input('what is your name')
+#print('my name is', username)
+num1=input('enter your fist name ')
+num2=input('enter your second surname ')
+print('my full name is',num2,num1)
+#num=(1)
+#nm=(2)
+#print(num+nm)
